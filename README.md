@@ -25,7 +25,7 @@ curl -fsSL https://raw.githubusercontent.com/zonal-coyote-9/dodcertinstaller/mai
 
 ### Windows (PowerShell as Administrator)
 ```powershell
-powershell -ExecutionPolicy Bypass -Command "Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/zonal-coyote-9/dodcertinstaller/main/OSCertInstallScript-Windows.ps1' -OutFile \"$env:TEMP\OSCertInstallScript-Windows.ps1\"; & \"$env:TEMP\OSCertInstallScript-Windows.ps1\""
+powershell -ExecutionPolicy Bypass -Command "Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/zonal-coyote-9/dodcertinstaller/main/OSCertInstallScript-Windows.ps1' -OutFile "$env:TEMP\OSCertInstallScript-Windows.ps1"; & "$env:TEMP\OSCertInstallScript-Windows.ps1""
 ```
 
 ## Local usage
